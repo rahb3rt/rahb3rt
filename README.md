@@ -2,7 +2,7 @@
 
 **Staff Site Reliability Engineer** — Kubernetes, Terraform, observability, and building SRE practices from zero.
 
-By day I'm a Staff SRE at ServiceNow, driving SLO standards and reliability practices across a multi-cloud platform. After hours I design, build, and operate a 14-service production platform that runs a real business — CI/CD, monitoring, SLO tracking, and embedded vehicle telemetry included.
+By day I'm a Staff SRE at ServiceNow, driving SLO standards and reliability practices across a multi-cloud platform. After hours I design, build, and operate a 15-service production platform that runs a real business — CI/CD, monitoring, SLO tracking, and embedded vehicle telemetry included.
 
 Most of that work lives in private repos (it runs my company), so the repos below document the engineering:
 
